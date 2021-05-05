@@ -24,7 +24,7 @@ There's a few things you'll need to do before your barebones mod is ready for te
 
 The next thing you'll need to change is the value of the string constant ModName within the Plugin class. It is set by the project template to "My Mod". You'll want to change that to a user friendly name (use spaces, capitalize words appropriately, etc). The ModName string not only sets the friendly name of your mod to BepInEx, but is also convenient for using other utility mods, such as [Mod Config Enforcer](https://www.nexusmods.com/valheim/mods/460).
 
-Once those are done, you're ready to start implementing your mod! If you aren't familiar with working with Harmony or BepInEx, see the related channels on the Valheim Modding discord server.
+Once those are done, you're ready to start implementing your mod! If you aren't familiar with working with Harmony or BepInEx, see the related channels on the [Valheim Modding discord server](https://discord.gg/MXqWrn532w).
 
 
 # **Anatomy of the Plugin class**
